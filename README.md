@@ -1,10 +1,16 @@
 # atlas-149-midi-transposer
 
-Turns a single-foot MIDI bass pedal (like Roland PK5-A) into a chord + interval + arp trigger
+**Pedal chords** · Transpose, double and arpeggiate incoming notes.
+
+![Atlas 149 Pedal chords CLAP editor with Interval, Inversion, Strum and Gate controls](docs/screenshot.png)
+
+[More in MIDI and tuning](https://github.com/offlineartisan/gedk-atlas#midi-and-tuning) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [stfufane/Midi-Transposer](https://github.com/stfufane/Midi-Transposer) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Turns a single-foot MIDI bass pedal (like Roland PK5-A) into a chord + interval + arp trigger
 
 ## Download (Linux & macOS CLAP)
 
