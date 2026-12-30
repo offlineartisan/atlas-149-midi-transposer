@@ -1,6 +1,6 @@
 [package]
 name = "atlas-149-midi-transposer"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Turns a single-foot MIDI bass pedal (like Roland PK5-A) into a chord + interval + arp trigger"
